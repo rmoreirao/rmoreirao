@@ -2,39 +2,39 @@
   <title>Platform Engineering: Internal developer sandboxes on AKS in Go, multi-region Azure architectures, Terraform-to-AVM migration, Dev Box automation, and chaos drills.</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="0.52" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="0.52" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#059669"/>
     </linearGradient>
-    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+    <linearGradient id="duo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#4F46E5"/>
     </linearGradient>
     <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
-      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.60"/>
+      <stop offset="0.45" stop-color="#4F46E5" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#DCE6F2" stop-opacity="0.20"/>
     </linearGradient>
   </defs>
   <defs>
     <clipPath id="pl1"><rect x="0.75" y="0.75" width="586.5" height="214.5" rx="14"/></clipPath>
-    <radialGradient id="rg-pl1" cx="0.92" cy="0.06" r="0.62">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="rg-pl1" cx="0.94" cy="0.06" r="0.62">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0.11"/>
+      <stop offset="0.55" stop-color="#4F46E5" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="586.5" height="214.5" rx="14" fill="#131922" stroke="#243041" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="586.5" height="214.5" rx="14" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
   <g clip-path="url(#pl1)">
     <rect width="588" height="216" fill="url(#rg-pl1)"/>
-    <rect width="588" height="4" fill="#38BDF8"/>
+    <rect width="588" height="4" fill="#4F46E5"/>
   </g>
-  <text x="28" y="38" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" text-anchor="start">CLOUD-NATIVE &amp; AKS PLATFORMS</text>
-  <text x="28" y="72" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" text-anchor="start">Platform Engineering</text>
-<text x="28" y="102.0" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Internal developer sandboxes on AKS in Go, multi-region</text>
-<text x="28" y="124.5" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Azure architectures, Terraform-to-AVM migration, Dev Box</text>
-<text x="28" y="147.0" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">automation, and chaos drills.</text>
-  <line x1="28" y1="172" x2="560" y2="172" stroke="#243041" stroke-width="1"/>
-  <text x="28" y="197" fill="#6E7D91" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" text-anchor="start">AKSAgentSandbox  ·  AKSMultiRegion  ·  tf2avm  ·  DevBox</text>
-  <text x="560" y="197" fill="#38BDF8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end">→</text>
+  <text x="28" y="38" fill="#4F46E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" text-anchor="start">CLOUD-NATIVE &amp; AKS PLATFORMS</text>
+  <text x="28" y="72" fill="#0F172A" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" text-anchor="start">Platform Engineering</text>
+<text x="28" y="102.0" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Internal developer sandboxes on AKS in Go, multi-region</text>
+<text x="28" y="124.5" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Azure architectures, Terraform-to-AVM migration, Dev Box</text>
+<text x="28" y="147.0" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">automation, and chaos drills.</text>
+  <line x1="28" y1="172" x2="560" y2="172" stroke="#DCE6F2" stroke-width="1"/>
+  <text x="28" y="197" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" text-anchor="start">AKSAgentSandbox  ·  AKSMultiRegion  ·  tf2avm  ·  DevBox</text>
+  <text x="560" y="197" fill="#4F46E5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end">→</text>
 </svg>

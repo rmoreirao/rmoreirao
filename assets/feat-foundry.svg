@@ -2,40 +2,40 @@
   <title>Foundry Models LCM (PLATFORM TOOLING): Track lifecycle stages and retirement dates of deployed Microsoft Foundry &amp; Azure OpenAI models across regions.</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="0.52" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="0.52" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#059669"/>
     </linearGradient>
-    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+    <linearGradient id="duo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#4F46E5"/>
     </linearGradient>
     <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
-      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.60"/>
+      <stop offset="0.45" stop-color="#4F46E5" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#DCE6F2" stop-opacity="0.20"/>
     </linearGradient>
   </defs>
   <defs>
     <clipPath id="ft5"><rect x="0.75" y="0.75" width="386.5" height="242.5" rx="14"/></clipPath>
-    <radialGradient id="rg-ft5" cx="0.92" cy="0.06" r="0.62">
-      <stop offset="0" stop-color="#34D399" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#34D399" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    <radialGradient id="rg-ft5" cx="0.94" cy="0.06" r="0.62">
+      <stop offset="0" stop-color="#059669" stop-opacity="0.11"/>
+      <stop offset="0.55" stop-color="#059669" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="386.5" height="242.5" rx="14" fill="#131922" stroke="#243041" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="386.5" height="242.5" rx="14" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
   <g clip-path="url(#ft5)">
     <rect width="388" height="244" fill="url(#rg-ft5)"/>
-    <rect width="388" height="4" fill="#34D399"/>
+    <rect width="388" height="4" fill="#059669"/>
   </g>
-  <rect x="24" y="24" width="129" height="23" rx="11" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="88.5" y="39.175" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" text-anchor="middle">PLATFORM TOOLING</text>
-  <text x="24" y="82" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21.5" font-weight="800" letter-spacing="-0.4" text-anchor="start">Foundry Models LCM</text>
-<text x="24" y="112.0" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">Track lifecycle stages and retirement</text>
-<text x="24" y="133.8" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">dates of deployed Microsoft Foundry &amp;</text>
-<text x="24" y="155.5" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">Azure OpenAI models across regions.</text>
-  <line x1="24" y1="198" x2="364" y2="198" stroke="#243041" stroke-width="1"/>
-  <text x="24" y="224" fill="#6E7D91" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="start">PowerShell  ·  Foundry  ·  CSV</text>
-  <text x="364" y="224" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" text-anchor="end">OPEN →</text>
+  <rect x="24" y="24" width="129" height="23" rx="11" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="88.5" y="39.175" fill="#059669" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" text-anchor="middle">PLATFORM TOOLING</text>
+  <text x="24" y="82" fill="#0F172A" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21.5" font-weight="800" letter-spacing="-0.4" text-anchor="start">Foundry Models LCM</text>
+<text x="24" y="112.0" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">Track lifecycle stages and retirement</text>
+<text x="24" y="133.8" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">dates of deployed Microsoft Foundry &amp;</text>
+<text x="24" y="155.5" fill="#475569" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">Azure OpenAI models across regions.</text>
+  <line x1="24" y1="198" x2="364" y2="198" stroke="#DCE6F2" stroke-width="1"/>
+  <text x="24" y="224" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="start">PowerShell  ·  Foundry  ·  CSV</text>
+  <text x="364" y="224" fill="#059669" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" text-anchor="end">OPEN →</text>
 </svg>

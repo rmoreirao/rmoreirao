@@ -2,18 +2,18 @@
   <title>Rodrigo Moreirao. Solving complex problems together with people. 20+ years in Software Development, Cloud Architecture and AI. Based in Amsterdam with 107+ open-source repositories, guides, workshops, and PoCs.</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="0.52" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="0.52" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#059669"/>
     </linearGradient>
-    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57"/>
-      <stop offset="1" stop-color="#38BDF8"/>
+    <linearGradient id="duo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#4F46E5"/>
     </linearGradient>
     <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
-      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.60"/>
+      <stop offset="0.45" stop-color="#4F46E5" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#DCE6F2" stop-opacity="0.20"/>
     </linearGradient>
   </defs>
   <style>
@@ -21,93 +21,85 @@
     .p1 { animation-delay: 1.6s; }
     .p2 { animation-delay: 3.2s; }
     @keyframes pulse {
-      0%, 100% { opacity: 0.35; transform: scale(1); }
-      50% { opacity: 0; transform: scale(2.6); }
+      0%, 100% { opacity: 0.28; transform: scale(1); }
+      50% { opacity: 0; transform: scale(2.5); }
     }
     @media (prefers-reduced-motion: reduce) {
       .pulse { animation: none; opacity: 0; }
     }
   </style>
   <defs>
-    <radialGradient id="glow-coral" cx="0.82" cy="0.24" r="0.46">
-      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#FF6B57" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow-sky" cx="0.90" cy="0.88" r="0.52">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/>
+    <radialGradient id="glow-a" cx="0.86" cy="0.20" r="0.50">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-warm" cx="0.16" cy="0.12" r="0.45">
-      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.09"/>
-      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    <radialGradient id="glow-b" cx="0.90" cy="0.90" r="0.52">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#F3F6FA" fill-opacity="0.07"/>
+    <radialGradient id="glow-c" cx="0.12" cy="0.10" r="0.45">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#0F172A" fill-opacity="0.065"/>
     </pattern>
     <clipPath id="hero-frame"><rect width="1200" height="440" rx="20"/></clipPath>
   </defs>
   <g clip-path="url(#hero-frame)">
-    <rect width="1200" height="440" fill="#0D1117"/>
+    <rect width="1200" height="440" fill="#F3F8FD"/>
     <rect width="1200" height="440" fill="url(#dots)"/>
-    <rect width="1200" height="440" fill="url(#glow-coral)"/>
-    <rect width="1200" height="440" fill="url(#glow-sky)"/>
-    <rect width="1200" height="440" fill="url(#glow-warm)"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="20" fill="none" stroke="#243041" stroke-width="1.5"/>
+    <rect width="1200" height="440" fill="url(#glow-a)"/>
+    <rect width="1200" height="440" fill="url(#glow-b)"/>
+    <rect width="1200" height="440" fill="url(#glow-c)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="20" fill="none" stroke="#DCE6F2" stroke-width="1.5"/>
 
-    <!-- Architectural workflow DAG motif -->
-    <path d="M 856 128 L 938 128 L 966 156 L 966 196" fill="none" stroke="#FF6B57" stroke-opacity="0.55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 1102 114 L 1028 114 L 998 144 L 998 196" fill="none" stroke="#38BDF8" stroke-opacity="0.60" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 856 310 L 930 310 L 966 274 L 966 244" fill="none" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 1102 322 L 1032 322 L 998 288 L 998 244" fill="none" stroke="#38BDF8" stroke-opacity="0.50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 856 128 L 844 218 L 856 310" fill="none" stroke="#324258" stroke-opacity="0.85" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 1102 114 L 1114 218 L 1102 322" fill="none" stroke="#324258" stroke-opacity="0.85" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 982 220 L 1114 218" fill="none" stroke="#FF6B57" stroke-opacity="0.35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 844 218 L 982 220" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle class="pulse p0" cx="856" cy="128" r="11" fill="#FF6B57"/>
-    <circle cx="856" cy="128" r="11" fill="#131922" stroke="#FF6B57" stroke-width="2.2"/>
-    <circle cx="856" cy="128" r="4" fill="#FF6B57"/>
-    <text x="856" y="106" fill="#9BA7B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" text-anchor="middle">DEVELOPMENT</text>
-    <circle class="pulse p1" cx="1102" cy="114" r="11" fill="#38BDF8"/>
-    <circle cx="1102" cy="114" r="11" fill="#131922" stroke="#38BDF8" stroke-width="2.2"/>
-    <circle cx="1102" cy="114" r="4" fill="#38BDF8"/>
-    <text x="1102" y="92" fill="#9BA7B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" text-anchor="middle">CLOUD</text>
-    <circle class="pulse p2" cx="856" cy="310" r="11" fill="#F59E0B"/>
-    <circle cx="856" cy="310" r="11" fill="#131922" stroke="#F59E0B" stroke-width="2.2"/>
-    <circle cx="856" cy="310" r="4" fill="#F59E0B"/>
-    <text x="856" y="342" fill="#9BA7B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" text-anchor="middle">AI</text>
-    <circle class="pulse p0" cx="1102" cy="322" r="11" fill="#34D399"/>
-    <circle cx="1102" cy="322" r="11" fill="#131922" stroke="#34D399" stroke-width="2.2"/>
-    <circle cx="1102" cy="322" r="4" fill="#34D399"/>
-    <text x="1102" y="354" fill="#9BA7B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" text-anchor="middle">PLATFORM</text>
-    <circle cx="844" cy="218" r="5.5" fill="#131922" stroke="#324258" stroke-width="1.8"/>
-    <circle cx="1114" cy="218" r="5.5" fill="#131922" stroke="#324258" stroke-width="1.8"/>
-    <circle class="pulse p0" cx="982" cy="220" r="24" fill="#FF6B57"/>
-    <circle cx="982" cy="220" r="36" fill="none" stroke="url(#coral-sky)" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="4 4"/>
-    <circle cx="982" cy="220" r="22" fill="#171F2B" stroke="url(#coral-sky)" stroke-width="2.4"/>
-    <circle cx="982" cy="220" r="8" fill="#FF6B57"/>
-    <text x="982" y="272" fill="#F3F6FA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2.0" text-anchor="middle">BUILD TOGETHER</text>
+    <path d="M 856 128 L 938 128 L 966 156 L 966 196" fill="none" stroke="#0284C7" stroke-opacity="0.60" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1102 114 L 1028 114 L 998 144 L 998 196" fill="none" stroke="#4F46E5" stroke-opacity="0.60" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 856 310 L 930 310 L 966 274 L 966 244" fill="none" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1102 322 L 1032 322 L 998 288 L 998 244" fill="none" stroke="#059669" stroke-opacity="0.58" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 856 128 L 844 218 L 856 310" fill="none" stroke="#BFD2E8" stroke-opacity="0.95" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1102 114 L 1114 218 L 1102 322" fill="none" stroke="#BFD2E8" stroke-opacity="0.95" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 982 220 L 1114 218" fill="none" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 844 218 L 982 220" fill="none" stroke="#4F46E5" stroke-opacity="0.35" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="pulse p0" cx="856" cy="128" r="11" fill="#0284C7"/>
+    <circle cx="856" cy="128" r="11" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/>
+    <circle cx="856" cy="128" r="4.2" fill="#0284C7"/>
+    <text x="856" y="106" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">DEVELOPMENT</text>
+    <circle class="pulse p1" cx="1102" cy="114" r="11" fill="#4F46E5"/>
+    <circle cx="1102" cy="114" r="11" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.2"/>
+    <circle cx="1102" cy="114" r="4.2" fill="#4F46E5"/>
+    <text x="1102" y="92" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">CLOUD</text>
+    <circle class="pulse p2" cx="856" cy="310" r="11" fill="#D97706"/>
+    <circle cx="856" cy="310" r="11" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+    <circle cx="856" cy="310" r="4.2" fill="#D97706"/>
+    <text x="856" y="342" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">AI</text>
+    <circle class="pulse p0" cx="1102" cy="322" r="11" fill="#059669"/>
+    <circle cx="1102" cy="322" r="11" fill="#FFFFFF" stroke="#059669" stroke-width="2.2"/>
+    <circle cx="1102" cy="322" r="4.2" fill="#059669"/>
+    <text x="1102" y="354" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">PLATFORM</text>
+    <circle cx="844" cy="218" r="5.5" fill="#FFFFFF" stroke="#BFD2E8" stroke-width="1.8"/>
+    <circle cx="1114" cy="218" r="5.5" fill="#FFFFFF" stroke="#BFD2E8" stroke-width="1.8"/>
+    <circle class="pulse p0" cx="982" cy="220" r="24" fill="#0284C7"/>
+    <circle cx="982" cy="220" r="36" fill="none" stroke="url(#duo)" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <circle cx="982" cy="220" r="22" fill="#FFFFFF" stroke="url(#duo)" stroke-width="2.5"/>
+    <circle cx="982" cy="220" r="8" fill="#0284C7"/>
+    <text x="982" y="272" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.0" text-anchor="middle">BUILD TOGETHER</text>
 
-    <!-- Eyebrow badge -->
-    <rect x="68" y="60" width="336" height="32" rx="16" fill="#FF6B57" fill-opacity="0.10" stroke="#FF6B57" stroke-opacity="0.48" stroke-width="1"/>
-    <circle cx="86" cy="76" r="4" fill="#FF6B57"/>
-    <text x="100" y="80.5" fill="#FF6B57" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.0" text-anchor="start">AMSTERDAM  ·  BUILDING IN PUBLIC</text>
+    <rect x="68" y="60" width="336" height="32" rx="16" fill="#0284C7" fill-opacity="0.09" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="86" cy="76" r="4" fill="#0284C7"/>
+    <text x="100" y="80.5" fill="#0284C7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.0" text-anchor="start">AMSTERDAM  ·  BUILDING IN PUBLIC</text>
 
-    <!-- Name -->
-    <text x="66" y="174" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.2" text-anchor="start">Rodrigo Moreirao</text>
+    <text x="66" y="174" fill="#0F172A" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.2" text-anchor="start">Rodrigo Moreirao</text>
 
-    <!-- Tagline -->
-    <text x="68" y="232" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.3">Solving complex problems <tspan fill="#FF6B57" font-weight="800">together</tspan> with people.</text>
+    <text x="68" y="232" fill="#0F172A" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.3">Solving complex problems <tspan fill="#0284C7" font-weight="800">together</tspan> with people.</text>
 
-    <!-- Gradient divider -->
     <rect x="68" y="264" width="132" height="4" rx="2" fill="url(#accent)"/>
 
-    <!-- Subtitle -->
-    <text x="68" y="314" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">20+ years in Software Development, Cloud Architecture &amp; AI</text>
+    <text x="68" y="314" fill="#0F172A" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">20+ years in Software Development, Cloud Architecture &amp; AI</text>
 
-    <!-- Sub-metadata -->
-    <text x="68" y="356" fill="#9BA7B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.8" text-anchor="start">107+ OPEN-SOURCE REPOS   ·   GUIDES &amp; WORKSHOPS   ·   PLATFORM &amp; AI POCS</text>
+    <text x="68" y="356" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.8" text-anchor="start">107+ OPEN-SOURCE REPOS   ·   GUIDES &amp; WORKSHOPS   ·   PLATFORM &amp; AI POCS</text>
 
-    <!-- Bottom bar -->
     <rect y="435" width="1200" height="5" fill="url(#accent)"/>
   </g>
 </svg>
