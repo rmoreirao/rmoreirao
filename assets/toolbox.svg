@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Toolbox: Languages (C#/.NET, Python, TypeScript, PowerShell, Go, Rust, Bicep, Shell), Cloud and Platform (Azure, AKS/Kubernetes, Docker, APIM, Entra ID, Azure Firewall, Dev Box, Terraform/AVM), AI and Agentic Dev (GitHub Copilot, Copilot CLI, Microsoft Foundry, MCP, LiteLLM, Custom Agents, Agent Skills, Workflow DAGs), DevSecOps and Delivery (GitHub Actions, GitHub Enterprise, ARC Runners, Supply-Chain Security, Codespaces, Azure DevOps, Chaos Engineering, OpenAPI).">
+  <title>Toolbox: Languages (C#/.NET, Python, TypeScript, PowerShell, Go, Rust, Bicep, Shell), Cloud and Platform (Azure, AKS/Kubernetes, Docker, APIM, Entra ID, Azure Firewall, Dev Box, Terraform/AVM), AI and Agentic Dev (GitHub Copilot, Copilot CLI, Microsoft Foundry, MCP, LiteLLM, Custom Agents, Agent Skills, Workflow DAGs), DevSecOps and Delivery (GitHub Actions, GitHub Enterprise, ARC Runners, Supply-Chain Security, Codespaces, Azure DevOps, Chaos Engineering, OpenAPI).</title>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="0.52" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="16" fill="#131922" stroke="#243041" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="4" rx="2" fill="url(#accent)"/>
+  <circle cx="31" cy="40" r="4" fill="#FF6B57"/>
+  <text x="42" y="44" fill="#FF6B57" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" text-anchor="start">LANGUAGES</text>
+  <rect x="26" y="66" width="94" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="73.0" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">C# / .NET</text>
+  <rect x="128" y="66" width="70" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="163.0" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Python</text>
+  <rect x="26" y="104" width="102" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="77.0" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">TypeScript</text>
+  <rect x="136" y="104" width="102" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="187.0" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">PowerShell</text>
+  <rect x="246" y="104" width="39" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="265.5" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Go</text>
+  <rect x="26" y="142" width="55" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="53.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Rust</text>
+  <rect x="89" y="142" width="63" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="120.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Bicep</text>
+  <rect x="160" y="142" width="63" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="191.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Shell</text>
+  <line x1="308.0" y1="28" x2="308.0" y2="210" stroke="#243041" stroke-width="1"/>
+  <circle cx="323" cy="40" r="4" fill="#38BDF8"/>
+  <text x="334" y="44" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" text-anchor="start">CLOUD &amp; PLATFORM</text>
+  <rect x="318" y="66" width="63" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="349.5" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Azure</text>
+  <rect x="389" y="66" width="94" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="436.0" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">AKS / K8s</text>
+  <rect x="491" y="66" width="70" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="526.0" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Docker</text>
+  <rect x="318" y="104" width="55" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="345.5" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">APIM</text>
+  <rect x="381" y="104" width="86" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="424.0" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Entra ID</text>
+  <rect x="318" y="142" width="133" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="384.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Azure Firewall</text>
+  <rect x="459" y="142" width="78" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="498.0" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Dev Box</text>
+  <rect x="318" y="180" width="141" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="388.5" y="198.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Terraform / AVM</text>
+  <line x1="600.0" y1="28" x2="600.0" y2="210" stroke="#243041" stroke-width="1"/>
+  <circle cx="615" cy="40" r="4" fill="#F59E0B"/>
+  <text x="626" y="44" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" text-anchor="start">AI &amp; AGENTIC DEV</text>
+  <rect x="610" y="66" width="133" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="676.5" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">GitHub Copilot</text>
+  <rect x="751" y="66" width="109" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="805.5" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Copilot CLI</text>
+  <rect x="610" y="104" width="156" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="688.0" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Microsoft Foundry</text>
+  <rect x="774" y="104" width="47" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="797.5" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">MCP</text>
+  <rect x="610" y="142" width="78" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="649.0" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">LiteLLM</text>
+  <rect x="696" y="142" width="125" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="758.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Custom Agents</text>
+  <rect x="610" y="180" width="117" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="668.5" y="198.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Agent Skills</text>
+  <rect x="735" y="180" width="125" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="797.5" y="198.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Workflow DAGs</text>
+  <line x1="892.0" y1="28" x2="892.0" y2="210" stroke="#243041" stroke-width="1"/>
+  <circle cx="907" cy="40" r="4" fill="#34D399"/>
+  <text x="918" y="44" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" text-anchor="start">DEVSECOPS &amp; DELIVERY</text>
+  <rect x="902" y="66" width="133" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="968.5" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">GitHub Actions</text>
+  <rect x="1043" y="66" width="125" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="1105.5" y="84.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">GH Enterprise</text>
+  <rect x="902" y="104" width="109" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="956.5" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">ARC Runners</text>
+  <rect x="1019" y="104" width="148" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="1093.0" y="122.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Supply-Chain Sec</text>
+  <rect x="902" y="142" width="102" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="953.0" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Codespaces</text>
+  <rect x="1012" y="142" width="117" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="1070.5" y="160.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Azure DevOps</text>
+  <rect x="902" y="180" width="94" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="949.0" y="198.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">Chaos Eng</text>
+  <rect x="1004" y="180" width="78" height="28" rx="8" fill="#171F2B" stroke="#324258" stroke-width="1"/>
+  <text x="1043.0" y="198.5" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle">OpenAPI</text>
+</svg>

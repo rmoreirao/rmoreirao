@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 173 40" width="173" height="40" role="img" aria-label="HANDS-ON LABS">
+  <title>HANDS-ON LABS</title>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="0.52" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="171.5" height="38.5" rx="10" fill="#131922" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="86.5" y="24.5" fill="#F3F6FA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4" text-anchor="middle">HANDS-ON LABS</text>
+</svg>

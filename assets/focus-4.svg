@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 146" width="588" height="146" role="img" aria-label="Collaborative Workshops &amp; Live Demos: Co-building runnable labs where developers and architects solve real problems together instead of watching slides alone.">
+  <title>Collaborative Workshops &amp; Live Demos: Co-building runnable labs where developers and architects solve real problems together instead of watching slides alone.</title>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="0.52" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="coral-sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B57" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#243041" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <defs>
+    <clipPath id="fc3"><rect x="0.75" y="0.75" width="586.5" height="144.5" rx="14"/></clipPath>
+    <radialGradient id="rg-fc3" cx="0.92" cy="0.06" r="0.62">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#34D399" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="586.5" height="144.5" rx="14" fill="#131922" stroke="#243041" stroke-width="1.5"/>
+  <g clip-path="url(#fc3)">
+    <rect width="588" height="146" fill="url(#rg-fc3)"/>
+    <rect width="588" height="4" fill="#34D399"/>
+  </g>
+  <rect x="24" y="26" width="36" height="24" rx="6" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="42" y="42" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">04</text>
+  <text x="72" y="44" fill="#F3F6FA" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" text-anchor="start">Collaborative Workshops &amp; Live Demos</text>
+<text x="24" y="76.0" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">Co-building runnable labs where developers and architects</text>
+<text x="24" y="97.5" fill="#9BA7B8" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start">solve real problems together instead of watching slides alone.</text>
+</svg>
